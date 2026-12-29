@@ -39,7 +39,7 @@
 
 https://github.com/user-attachments/assets/bf38285e-a81c-4d15-8e54-2b0b6391d47a
 
-<p align="center"><sub>Si el video no carga, <a href="https://imgur.com/1C8xFZL">míralo en Imgur</a> o <a href="media/adonis-comercial.mp4">descárgalo</a>.</sub></p>
+<p align="center"><sub>Si el video no carga, <a href="https://imgur.com/1C8xFZL">míralo en Imgur</a></sub></p>
 
 ## Qué resuelve
 
