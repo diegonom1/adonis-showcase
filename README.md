@@ -23,10 +23,10 @@
 <!-- VIDEO: en GitHub, edita este archivo y arrastra aquí media/adonis-comercial.mp4 para que se reproduzca dentro del README. Después borra este comentario. -->
 
 <p align="center">
-  <a href="media/adonis-comercial.mp4"><img src="media/intro.gif" alt="Intro del comercial: ¿tres apps? Mejor, todo en una." width="640"></a>
+  <a href="https://imgur.com/1C8xFZL"><img src="media/intro.gif" alt="Intro del comercial: ¿tres apps? Mejor, todo en una." width="640"></a>
 </p>
 
-<p align="center"><a href="media/adonis-comercial.mp4"><b>▶ Ver el comercial completo (1 min)</b></a></p>
+<p align="center"><a href="https://imgur.com/1C8xFZL"><b>▶ Ver el comercial completo (1 min)</b></a> · <a href="media/adonis-comercial.mp4">descargar MP4</a></p>
 
 ## Qué resuelve
 
