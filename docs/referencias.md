@@ -79,7 +79,7 @@ calorías por 100 g = 4 × proteína + 4 × carbohidratos + 9 × grasa
 ## Catálogos
 
 - **Ejercicios:** 43 ejercicios curados de [hasaneyldrm/exercises-dataset](https://github.com/hasaneyldrm/exercises-dataset), con animaciones de Gym Visual (licencia comprada).
-- **Alimentos:** 200 alimentos en 10 categorías, por 100 g. Es una compilación aproximada con base en USDA FoodData Central, tablas del INCMNSZ y etiquetas nutrimentales. Se generó con ayuda de IA y una parte se revisó contra fuentes reales; por eso se presenta como aproximada.
+- **Alimentos:** 200 alimentos en 10 categorías, por 100 g. Es una compilación aproximada con base en USDA FoodData Central, tablas del INCMNSZ y etiquetas nutrimentales. Solo una parte se ha verificado contra fuentes originales, así que los valores son de referencia.
 
 ## Citas
 

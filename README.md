@@ -5,7 +5,8 @@
 <h1 align="center">Adonis</h1>
 
 <p align="center">
-  <b>Entrena. Come. Descansa.</b> Una app móvil que junta entrenamiento, alimentación y sueño en un solo lugar.
+  <b>Entrena. Come. Descansa.</b><br>
+  App móvil que junta entrenamiento, alimentación y sueño en un solo lugar, con rangos, rachas y logros que motivan a ser constante.
 </p>
 
 <p align="center">
@@ -14,21 +15,41 @@
   <img alt="SQLite" src="https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white">
   <img alt="Supabase" src="https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white">
   <img alt="Android" src="https://img.shields.io/badge/Android-34A853?logo=android&logoColor=white">
+  <img alt="Proyecto de titulación" src="https://img.shields.io/badge/CETI-Proyecto%20de%20titulaci%C3%B3n-F0834F">
 </p>
 
-> **Este repositorio es solo de presentación.** El código de Adonis es privado. Aquí están el video, las capturas, cómo funciona y cómo se hizo.
+<table align="center">
+  <tr>
+    <td align="center"><b>3 pilares</b><br><sub>en una sola app</sub></td>
+    <td align="center"><b>43 ejercicios</b><br><sub>con animación de la técnica</sub></td>
+    <td align="center"><b>200 alimentos</b><br><sub>en 10 categorías</sub></td>
+    <td align="center"><b>21 logros</b><br><sub>y rangos por músculo</sub></td>
+    <td align="center"><b>Sin conexión</b><br><sub>con respaldo en la nube</sub></td>
+  </tr>
+</table>
+
+> [!NOTE]
+> Este repositorio es solo de presentación. El código de Adonis es privado; aquí están el video, las capturas, cómo funciona y cómo se hizo.
+
+## Contenido
+
+[Video](#video) · [Qué resuelve](#qué-resuelve) · [Funciones](#funciones) · [Capturas](#capturas) · [Cómo funciona por dentro](#cómo-funciona-por-dentro) · [Diseño](#diseño) · [Cómo se hizo](#cómo-se-hizo) · [Equipo](#equipo) · [Tecnologías](#tecnologías)
 
 ## Video
 
 https://github.com/user-attachments/assets/bf38285e-a81c-4d15-8e54-2b0b6391d47a
 
-<p align="center">Si el video no carga, <a href="https://imgur.com/1C8xFZL">míralo en Imgur</a>.</p>
+<p align="center"><sub>Si el video no carga, <a href="https://imgur.com/1C8xFZL">míralo en Imgur</a> o <a href="media/adonis-comercial.mp4">descárgalo</a>.</sub></p>
 
 ## Qué resuelve
 
-Quien entrena por su cuenta suele usar una app para el gimnasio, otra para contar calorías y otra para el sueño. Los datos quedan dispersos y es difícil ver cómo se relacionan.
+Quien entrena por su cuenta suele usar una app para el gimnasio, otra para contar calorías y otra para el sueño. Los datos quedan dispersos y es difícil ver cómo se relacionan entre sí.
 
 Adonis junta los tres pilares en una sola app, con un inicio que resume el día y un sistema de rangos, rachas y logros que motiva a ser constante. Funciona sin conexión y respalda los datos en la nube para no perderlos al cambiar de celular.
+
+<p align="center">
+  <img src="media/pantallas.webp" alt="Las cuatro pestañas de Adonis: Inicio, Entrenamiento, Alimentación y Sueño" width="100%">
+</p>
 
 ## Funciones
 
@@ -36,7 +57,7 @@ Adonis junta los tres pilares en una sola app, con un inicio que resume el día 
 - **Hoy toca:** la rutina del día según tu split semanal, o "hoy descansas".
 - **Tu día:** calorías y macros contra tu meta, y cómo dormiste anoche.
 - **Rachas** de ejercicio, alimentación y sueño, con la semana a la vista.
-- **Mapa muscular** con el rango de cada grupo y gráficas de la semana que puedes elegir.
+- **Mapa muscular** con el rango de cada grupo y gráficas de la semana que tú eliges.
 
 ### Entrenamiento
 - **Rutinas propias y de ejemplo** (Push, Pull y Legs), y un **split semanal** que marca qué toca cada día.
@@ -47,7 +68,7 @@ Adonis junta los tres pilares en una sola app, con un inicio que resume el día 
 ### Alimentación
 - **Meta calórica personal** calculada con la fórmula de Mifflin-St Jeor, con objetivos de proteína, carbohidratos y grasa.
 - **Registro por comida** (desayuno, comida, cena y snack) desde un **catálogo de 200 alimentos** en 10 categorías.
-- **Crear alimentos y platillos:** las calorías salen de los macros y los platillos se arman con ingredientes, peso cocinado, porciones y foto.
+- **Crear alimentos y platillos:** las calorías salen de los macros y los platillos se arman con ingredientes, peso cocinado y porciones.
 - **Historial por día** que marca cuándo cumpliste la meta.
 
 ### Sueño
@@ -58,7 +79,7 @@ Adonis junta los tres pilares en una sola app, con un inicio que resume el día 
 
 ### Rangos, rachas y logros
 - **Rangos por grupo muscular** de Bronce a Élite, calculados con el 1RM estimado contra estándares de fuerza públicos según sexo y peso corporal. Se ven sobre una figura anatómica en pedestal y nunca bajan.
-- **Rachas por pilar** y **21 logros**, con los de racha nombrados como la Grecia antigua: Corona de olivo, Corona de laurel y Olimpiada.
+- **Rachas por pilar** y **21 logros**. Los de racha llevan nombres de la Grecia antigua: Corona de olivo, Corona de laurel y Olimpiada.
 
 ### Estadísticas, cuenta y estilo
 - **Estadísticas** por semana o periodo: consistencia general y gráficas de cada pilar.
@@ -67,57 +88,67 @@ Adonis junta los tres pilares en una sola app, con un inicio que resume el día 
 
 ## Capturas
 
-**Inicio y estadísticas**
+### Inicio y estadísticas
 
-<p>
-  <img src="capturas/inicio.webp" width="200" alt="Inicio con Hoy toca, Tu día y rachas">
-  <img src="capturas/inicio-mapa-muscular.webp" width="200" alt="Mapa muscular y gráficas de la semana">
-  <img src="capturas/inicio-graficas.webp" width="200" alt="Gráficas de calidad de sueño y calorías contra la meta">
-  <img src="capturas/estadisticas-general.webp" width="200" alt="Estadísticas generales con la consistencia de cada pilar">
-</p>
+<table>
+  <tr>
+    <td align="center"><img src="capturas/inicio.webp" width="190" alt="Inicio con Hoy toca, Tu día y rachas"><br><sub>Inicio</sub></td>
+    <td align="center"><img src="capturas/inicio-mapa-muscular.webp" width="190" alt="Mapa muscular y gráficas de la semana"><br><sub>Mapa muscular</sub></td>
+    <td align="center"><img src="capturas/inicio-graficas.webp" width="190" alt="Gráficas de calidad de sueño y calorías contra la meta"><br><sub>Gráficas de la semana</sub></td>
+    <td align="center"><img src="capturas/estadisticas-general.webp" width="190" alt="Consistencia de cada pilar"><br><sub>Consistencia por pilar</sub></td>
+  </tr>
+</table>
 
-**Entrenamiento**
+### Entrenamiento
 
-<p>
-  <img src="capturas/entrenamiento.webp" width="200" alt="Pestaña de entrenamiento con split semanal y racha">
-  <img src="capturas/ejercicios.webp" width="200" alt="Catálogo de ejercicios con filtros">
-  <img src="capturas/rutina-editor.webp" width="200" alt="Editor de rutina con series, peso, repeticiones y descanso">
-  <img src="capturas/entrenamiento-historial.webp" width="200" alt="Historial de entrenamientos">
-</p>
-<p>
-  <img src="capturas/rangos.webp" width="200" alt="Rangos sobre la figura anatómica en pedestal">
-  <img src="capturas/rango-detalle.webp" width="200" alt="Detalle del rango de pectorales con el 1RM estimado">
-  <img src="capturas/estadisticas-entrenamiento.webp" width="200" alt="Estadísticas de entrenamiento">
-  <img src="capturas/estadisticas-1rm.webp" width="200" alt="Mejor 1RM estimado y series por grupo muscular">
-</p>
+<table>
+  <tr>
+    <td align="center"><img src="capturas/entrenamiento.webp" width="190" alt="Pestaña de entrenamiento con split semanal y racha"><br><sub>Split semanal y racha</sub></td>
+    <td align="center"><img src="capturas/ejercicios.webp" width="190" alt="Catálogo de ejercicios con filtros"><br><sub>Catálogo de ejercicios</sub></td>
+    <td align="center"><img src="capturas/rutina-editor.webp" width="190" alt="Editor de rutina con series, peso, repeticiones y descanso"><br><sub>Editor de rutina</sub></td>
+    <td align="center"><img src="capturas/entrenamiento-historial.webp" width="190" alt="Historial de entrenamientos"><br><sub>Historial</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="capturas/rangos.webp" width="190" alt="Rangos sobre la figura anatómica en pedestal"><br><sub>Rangos por músculo</sub></td>
+    <td align="center"><img src="capturas/rango-detalle.webp" width="190" alt="Detalle del rango de pectorales con el 1RM estimado"><br><sub>Cuánto falta para subir</sub></td>
+    <td align="center"><img src="capturas/estadisticas-entrenamiento.webp" width="190" alt="Entrenamientos y volumen por día"><br><sub>Volumen por día</sub></td>
+    <td align="center"><img src="capturas/estadisticas-1rm.webp" width="190" alt="Mejor 1RM estimado y series por grupo muscular"><br><sub>1RM y series por músculo</sub></td>
+  </tr>
+</table>
 
-**Alimentación**
+### Alimentación
 
-<p>
-  <img src="capturas/alimentacion.webp" width="200" alt="Pestaña de alimentación con calorías, macros y comidas del día">
-  <img src="capturas/alimentos-catalogo.webp" width="200" alt="Catálogo de alimentos por categoría">
-  <img src="capturas/agregar-alimento.webp" width="200" alt="Agregar un alimento en gramos">
-  <img src="capturas/crear-platillo.webp" width="200" alt="Crear un platillo con ingredientes">
-</p>
-<p>
-  <img src="capturas/platillo-detalle.webp" width="200" alt="Detalle de un platillo por porción">
-  <img src="capturas/alimentacion-historial.webp" width="200" alt="Historial de calorías por día contra la meta">
-  <img src="capturas/estadisticas-alimentacion.webp" width="200" alt="Estadísticas de alimentación">
-</p>
+<table>
+  <tr>
+    <td align="center"><img src="capturas/alimentacion.webp" width="190" alt="Calorías, macros y comidas del día"><br><sub>Tu día en calorías</sub></td>
+    <td align="center"><img src="capturas/alimentos-catalogo.webp" width="190" alt="Catálogo de alimentos por categoría"><br><sub>Catálogo de alimentos</sub></td>
+    <td align="center"><img src="capturas/agregar-alimento.webp" width="190" alt="Agregar un alimento en gramos"><br><sub>Agregar en gramos</sub></td>
+    <td align="center"><img src="capturas/crear-platillo.webp" width="190" alt="Crear un platillo con ingredientes"><br><sub>Crear platillo</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="capturas/platillo-calculos.webp" width="190" alt="Calorías y macros del platillo por porción"><br><sub>Cálculo por porción</sub></td>
+    <td align="center"><img src="capturas/alimentacion-historial.webp" width="190" alt="Historial de calorías por día contra la meta"><br><sub>Historial contra la meta</sub></td>
+    <td align="center"><img src="capturas/estadisticas-alimentacion.webp" width="190" alt="Estadísticas de alimentación"><br><sub>Estadísticas</sub></td>
+    <td></td>
+  </tr>
+</table>
 
-**Sueño**
+### Sueño
 
-<p>
-  <img src="capturas/sueno.webp" width="200" alt="Pestaña de sueño con la noche anterior y la gráfica semanal">
-  <img src="capturas/sueno-noches.webp" width="200" alt="Racha y noches recientes con su calidad">
-  <img src="capturas/noche-detalle.webp" width="200" alt="Detalle de una noche">
-  <img src="capturas/alarma-sonando.webp" width="200" alt="Alarma sonando con posponer y detener">
-</p>
-<p>
-  <img src="capturas/horario-objetivo.webp" width="200" alt="Horario objetivo de dormir y despertar">
-  <img src="capturas/estadisticas-sueno.webp" width="200" alt="Estadísticas de sueño">
-  <img src="capturas/estadisticas-sueno-horarios.webp" width="200" alt="Horas de acostarse y de levantarse">
-</p>
+<table>
+  <tr>
+    <td align="center"><img src="capturas/sueno.webp" width="190" alt="La noche anterior y la gráfica semanal"><br><sub>Tu noche y la semana</sub></td>
+    <td align="center"><img src="capturas/sueno-noches.webp" width="190" alt="Racha y noches recientes con su calidad"><br><sub>Noches recientes</sub></td>
+    <td align="center"><img src="capturas/noche-detalle.webp" width="190" alt="Detalle de una noche"><br><sub>Detalle de la noche</sub></td>
+    <td align="center"><img src="capturas/alarma-sonando.webp" width="190" alt="Alarma sonando con posponer y detener"><br><sub>Alarma</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="capturas/horario-objetivo.webp" width="190" alt="Horario objetivo de dormir y despertar"><br><sub>Horario objetivo</sub></td>
+    <td align="center"><img src="capturas/estadisticas-sueno.webp" width="190" alt="Estadísticas de sueño"><br><sub>Estadísticas</sub></td>
+    <td align="center"><img src="capturas/estadisticas-sueno-horarios.webp" width="190" alt="Horas de acostarse y de levantarse"><br><sub>Horarios de la semana</sub></td>
+    <td></td>
+  </tr>
+</table>
 
 ## Cómo funciona por dentro
 
@@ -129,17 +160,17 @@ flowchart TB
         Cubit --> Repo["Repositorios"]
     end
     Repo --> SQLite[("SQLite en el celular<br/>(sqflite)")]
-    Seed["Catálogos sembrados<br/>43 ejercicios · 200 alimentos"] --> SQLite
+    Seed["Catálogos incluidos en la app<br/>43 ejercicios · 200 alimentos"] --> SQLite
     Repo --> Supa["Supabase<br/>cuentas y respaldo"]
     Google["Inicio de sesión<br/>con Google"] --> Supa
-    Alarm["Alarmas del sistema<br/>(paquete alarm)"] --- Cubit
+    Alarm["Alarmas del sistema"] --- Cubit
 ```
 
 Decisiones de arquitectura que guían todo el proyecto:
 
 - **Feature-first en tres capas.** Cada función vive en su carpeta con dominio, datos y presentación. Los estados de los Cubits son clases selladas y las dependencias se arman en un solo punto de composición.
 - **Plan separado de ejecución.** Lo que se registra guarda una copia de los datos: una comida registrada no cambia si después editas el alimento, y un entrenamiento conserva su nombre aunque borres la rutina.
-- **Primero sin conexión.** Los datos viven en SQLite en el celular, los catálogos vienen sembrados en la app y las fuentes van empaquetadas. La nube solo respalda.
+- **Primero sin conexión.** Los datos viven en SQLite en el celular, los catálogos vienen dentro de la app y las fuentes van empaquetadas. La nube solo respalda.
 - **Pilares independientes.** Entrenamiento, alimentación y sueño guardan sus datos por separado; solo el Inicio lee de los tres.
 - **Cronómetros con marcas de tiempo.** El descanso guarda la hora en que termina, no un contador, así que sigue bien aunque la app pase a segundo plano.
 
@@ -169,13 +200,13 @@ Proyecto de titulación del Tecnólogo en Desarrollo de Software, CETI plantel T
 | **Diego Ismael García Camacho** · [@diegonom1](https://github.com/diegonom1) | Alimentación, sueño y cuentas con respaldo en la nube |
 | **Alder Daniel Almaraz Flores** | Entrenamiento, catálogo de ejercicios y gamificación |
 
-Asesoría técnica: Lic. Miriam Nayely Anastacio Saiz. Asesoría metodológica: Mtra. Rosa Lizeth Martínez Hernández.
+Con la asesoría técnica y metodológica de profesoras del CETI.
 
 ## Tecnologías
 
 | Herramienta | Para qué se usa |
 |---|---|
-| Flutter y Dart | App multiplataforma, hoy publicada para Android |
+| Flutter y Dart | App multiplataforma, hoy disponible para Android como APK |
 | flutter_bloc (Cubit) | Manejo de estado |
 | SQLite (sqflite) | Base de datos local sin conexión |
 | Supabase | Cuentas con correo verificado y respaldo de datos |
@@ -197,4 +228,4 @@ Asesoría técnica: Lic. Miriam Nayely Anastacio Saiz. Asesoría metodológica: 
 - Datos de alimentos con base en USDA FoodData Central, tablas del INCMNSZ y etiquetas nutrimentales.
 - Fuentes Jost y DM Sans, con licencia SIL Open Font License.
 
-© 2026 Diego Ismael García Camacho y Alder Daniel Almaraz Flores. Las capturas, el video y el diseño se muestran con fines de portafolio; todos los derechos reservados.
+<sub>© 2026 Diego Ismael García Camacho y Alder Daniel Almaraz Flores. Las capturas, el video y el diseño se muestran con fines de portafolio; todos los derechos reservados.</sub>
