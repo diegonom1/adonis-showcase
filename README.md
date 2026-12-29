@@ -20,7 +20,7 @@
 
 ## Video
 
-<!-- VIDEO: en GitHub, edita este archivo y arrastra aquí media/adonis-comercial.mp4 para que se reproduzca dentro del README. Después borra este comentario. -->
+
 
 <p align="center">
   <a href="https://imgur.com/1C8xFZL"><img src="media/intro.gif" alt="Intro del comercial: ¿tres apps? Mejor, todo en una." width="640"></a>
