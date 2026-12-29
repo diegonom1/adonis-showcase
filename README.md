@@ -22,6 +22,10 @@
 
 
 
+https://github.com/user-attachments/assets/bf38285e-a81c-4d15-8e54-2b0b6391d47a
+
+
+
 <p align="center">
   <a href="https://imgur.com/1C8xFZL"><img src="media/intro.gif" alt="Intro del comercial: ¿tres apps? Mejor, todo en una." width="640"></a>
 </p>
