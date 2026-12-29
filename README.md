@@ -20,17 +20,9 @@
 
 ## Video
 
-
-
 https://github.com/user-attachments/assets/bf38285e-a81c-4d15-8e54-2b0b6391d47a
 
-
-
-<p align="center">
-  <a href="https://imgur.com/1C8xFZL"><img src="media/intro.gif" alt="Intro del comercial: ¿tres apps? Mejor, todo en una." width="640"></a>
-</p>
-
-<p align="center"><a href="https://imgur.com/1C8xFZL"><b>▶ Ver el comercial completo (1 min)</b></a> · <a href="media/adonis-comercial.mp4">descargar MP4</a></p>
+<p align="center">Si el video no carga, <a href="https://imgur.com/1C8xFZL">míralo en Imgur</a>.</p>
 
 ## Qué resuelve
 
