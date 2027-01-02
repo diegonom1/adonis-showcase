@@ -25,7 +25,7 @@
     <td align="center"><b>200 alimentos</b><br><sub>en 10 categorías</sub></td>
     <td align="center"><b>21 logros</b><br><sub>y rangos por músculo</sub></td>
     <td align="center"><b>Sin conexión</b><br><sub>con respaldo en la nube</sub></td>
-    <td align="center"><b>+1,100 pruebas</b><br><sub>automatizadas</sub></td>
+    <td align="center"><b>+700 pruebas</b><br><sub>automatizadas</sub></td>
   </tr>
 </table>
 
@@ -195,7 +195,7 @@ Las fórmulas y sus fuentes (1RM, rangos, calidad del sueño, metabolismo y calo
 - **Scrum** con sprints de una semana y backlog en Notion.
 - **Diseño antes que código.** Cada función se diseñó primero en un documento de diseño (tablas y relaciones, funciones, reglas de negocio y validaciones, como no aceptar cantidades de 0 gramos), que refinábamos y después implementábamos con asistencia de IA. El proceso está en [docs/proceso.md](docs/proceso.md).
 - **Git** con una rama por función, commits en español y revisión del compañero cuando un cambio tocaba su parte.
-- **Calidad:** más de 1,100 pruebas automatizadas con `flutter test`, que pasan todas, además de plan de pruebas, Reporte Técnico, manual técnico y manual de usuario.
+- **Calidad:** más de 700 pruebas automatizadas con `flutter test`, que pasan todas, además de plan de pruebas, Reporte Técnico, manual técnico y manual de usuario.
 - Ninguno de los dos había programado en Dart ni en Flutter antes de este proyecto.
 
 ## Equipo
