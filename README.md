@@ -85,7 +85,7 @@ Adonis junta los tres pilares en una sola app, con un inicio que resume el día 
 - **Gráfica semanal** con la franja recomendada de 7 a 9 h, horario objetivo y detalle de cada noche.
 
 ### Rangos, rachas y logros
-- **Rangos en 12 grupos musculares**, de Bronce a Élite, calculados con el 1RM estimado contra estándares de fuerza públicos según sexo y peso corporal. Se ven sobre una figura anatómica en pedestal y no bajan aunque cambie tu peso corporal.
+- **Rangos en 12 grupos musculares**, de Bronce a Élite, calculados con el 1RM estimado contra estándares de fuerza públicos según sexo y peso corporal. Se ven sobre una figura anatómica en pedestal y no bajan aunque cambie tu peso corporal o entrenes menos.
 - **Rachas por pilar** y **21 logros**. Los de racha llevan nombres de la Grecia antigua: Corona de olivo, Corona de laurel y Olimpiada.
 
 ### Estadísticas, cuenta y estilo
