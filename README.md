@@ -25,7 +25,7 @@
     <td align="center"><b>200 alimentos</b><br><sub>en 10 categorías</sub></td>
     <td align="center"><b>21 logros</b><br><sub>y rangos por músculo</sub></td>
     <td align="center"><b>Sin conexión</b><br><sub>con respaldo en la nube</sub></td>
-    <td align="center"><b>+700 pruebas</b><br><sub>automatizadas</sub></td>
+    <td align="center"><b>+1,100 pruebas</b><br><sub>automatizadas</sub></td>
   </tr>
 </table>
 
@@ -69,7 +69,7 @@ Adonis junta los tres pilares en una sola app, con un inicio que resume el día 
 ### Entrenamiento
 - **Rutinas propias y de ejemplo** (Push, Pull y Legs), y un **split semanal** que marca qué toca cada día.
 - **Catálogo de 43 ejercicios** con animación de la técnica y filtros por músculo y equipo.
-- **Entrenamiento en vivo:** series con peso, repeticiones y descanso, cronómetro de descanso y resumen al terminar.
+- **Entrenamiento en vivo:** series con peso, repeticiones y descanso (los ejercicios de peso corporal solo piden repeticiones), cronómetro de descanso y resumen al terminar.
 - **Historial editable**, 1RM estimado por ejercicio y conversión entre kg y lb.
 
 ### Alimentación
@@ -85,7 +85,7 @@ Adonis junta los tres pilares en una sola app, con un inicio que resume el día 
 - **Gráfica semanal** con la franja recomendada de 7 a 9 h, horario objetivo y detalle de cada noche.
 
 ### Rangos, rachas y logros
-- **Rangos en 12 grupos musculares**, de Bronce a Élite, calculados con el 1RM estimado contra estándares de fuerza públicos según sexo y peso corporal. Se ven sobre una figura anatómica en pedestal y solo suben: no bajan aunque cambie tu peso.
+- **Rangos en 12 grupos musculares**, de Bronce a Élite, calculados con el 1RM estimado contra estándares de fuerza públicos según sexo y peso corporal. Se ven sobre una figura anatómica en pedestal y no bajan aunque cambie tu peso corporal.
 - **Rachas por pilar** y **21 logros**. Los de racha llevan nombres de la Grecia antigua: Corona de olivo, Corona de laurel y Olimpiada.
 
 ### Estadísticas, cuenta y estilo
@@ -195,7 +195,7 @@ Las fórmulas y sus fuentes (1RM, rangos, calidad del sueño, metabolismo y calo
 - **Scrum** con sprints de una semana y backlog en Notion.
 - **Diseño antes que código.** Cada función se diseñó primero en un documento de diseño (tablas y relaciones, funciones, reglas de negocio y validaciones, como no aceptar cantidades de 0 gramos), que refinábamos y después implementábamos con asistencia de IA. El proceso está en [docs/proceso.md](docs/proceso.md).
 - **Git** con una rama por función, commits en español y revisión del compañero cuando un cambio tocaba su parte.
-- **Calidad:** más de 700 pruebas automatizadas con `flutter test`, que pasan todas, además de plan de pruebas, Reporte Técnico, manual técnico y manual de usuario.
+- **Calidad:** más de 1,100 pruebas automatizadas con `flutter test`, que pasan todas, además de plan de pruebas, Reporte Técnico, manual técnico y manual de usuario.
 - Ninguno de los dos había programado en Dart ni en Flutter antes de este proyecto.
 
 ## Equipo
