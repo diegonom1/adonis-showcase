@@ -25,6 +25,7 @@
     <td align="center"><b>200 alimentos</b><br><sub>en 10 categorías</sub></td>
     <td align="center"><b>21 logros</b><br><sub>y rangos por músculo</sub></td>
     <td align="center"><b>Sin conexión</b><br><sub>con respaldo en la nube</sub></td>
+    <td align="center"><b>+1,100 pruebas</b><br><sub>automatizadas</sub></td>
   </tr>
 </table>
 
@@ -84,7 +85,7 @@ Adonis junta los tres pilares en una sola app, con un inicio que resume el día 
 - **Gráfica semanal** con la franja recomendada de 7 a 9 h, horario objetivo y detalle de cada noche.
 
 ### Rangos, rachas y logros
-- **Rangos por grupo muscular** de Bronce a Élite, calculados con el 1RM estimado contra estándares de fuerza públicos según sexo y peso corporal. Se ven sobre una figura anatómica en pedestal y nunca bajan.
+- **Rangos en 12 grupos musculares**, de Bronce a Élite, calculados con el 1RM estimado contra estándares de fuerza públicos según sexo y peso corporal. Se ven sobre una figura anatómica en pedestal y solo suben: no bajan aunque cambie tu peso.
 - **Rachas por pilar** y **21 logros**. Los de racha llevan nombres de la Grecia antigua: Corona de olivo, Corona de laurel y Olimpiada.
 
 ### Estadísticas, cuenta y estilo
@@ -187,14 +188,14 @@ Las fórmulas y sus fuentes (1RM, rangos, calidad del sueño, metabolismo y calo
 - **Identidad griega:** el nombre, el logo φ (el número áureo), la greca, la figura en pedestal y los logros de coronas vienen de la Grecia antigua, como detalles sobre una interfaz limpia y fácil de usar.
 - **Rediseño completo de UX/UI** con un sistema de diseño propio: tokens de color y espacio, componentes comunes y dos estilos (Ática y Olimpia), cada uno en claro y oscuro.
 - **Tipografía** Jost en títulos y DM Sans en texto, empaquetadas para funcionar sin internet.
-- **Accesibilidad:** pruebas de contraste de las cuatro paletas y una revisión automática de textos cortados en todas las pantallas con letra al 130 %.
+- **Accesibilidad:** pruebas automatizadas de contraste en las cuatro paletas (4.5:1 para texto y 3:1 para figuras) y de textos cortados con letra al 130 % en pantallas, hojas y diálogos.
 
 ## Cómo se hizo
 
 - **Scrum** con sprints de una semana y backlog en Notion.
 - **Diseño antes que código.** Cada función se diseñó primero en un documento de diseño (tablas y relaciones, funciones, reglas de negocio y validaciones, como no aceptar cantidades de 0 gramos), que refinábamos y después implementábamos con asistencia de IA. El proceso está en [docs/proceso.md](docs/proceso.md).
 - **Git** con una rama por función, commits en español y revisión del compañero cuando un cambio tocaba su parte.
-- **Calidad:** pruebas automatizadas con `flutter test`, plan de pruebas, Reporte Técnico, manual técnico y manual de usuario.
+- **Calidad:** más de 1,100 pruebas automatizadas con `flutter test`, que pasan todas, además de plan de pruebas, Reporte Técnico, manual técnico y manual de usuario.
 - Ninguno de los dos había programado en Dart ni en Flutter antes de este proyecto.
 
 ## Equipo
