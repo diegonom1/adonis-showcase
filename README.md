@@ -175,7 +175,7 @@ flowchart TB
 
 Decisiones de arquitectura que guían todo el proyecto:
 
-- **Feature-first en tres capas.** Cada función vive en su carpeta con dominio, datos y presentación. Los estados de los Cubits son clases selladas y las dependencias se arman en un solo punto de composición.
+- **Feature-first en tres capas.** La app se divide en 16 módulos (como entrenamiento, rutinas, alimentación, sueño, estadísticas, gamificación y cuenta), cada uno con dominio, datos y presentación. Los estados de los Cubits son clases selladas y las dependencias se arman en un solo punto de composición.
 - **Plan separado de ejecución.** Lo que se registra guarda una copia de los datos: una comida registrada no cambia si después editas el alimento, y un entrenamiento conserva su nombre aunque borres la rutina.
 - **Primero sin conexión.** Los datos viven en SQLite en el celular, los catálogos vienen dentro de la app y las fuentes van empaquetadas. La nube solo respalda.
 - **Pilares independientes.** Entrenamiento, alimentación y sueño guardan sus datos por separado; solo el Inicio lee de los tres.
