@@ -28,6 +28,12 @@
   </tr>
 </table>
 
+| | |
+|---|---|
+| **Mi parte** | Proyecto de titulación en equipo de 2. Me encargué de alimentación, sueño y cuentas con respaldo en la nube ([ver equipo](#equipo)). |
+| **Resultado** | Presentado y aprobado en noviembre de 2026; participó en la Expo INGETEC 2026B. |
+| **Cómo** | Cada función empezó en un documento de diseño y después se implementó con asistencia de IA ([ver proceso](docs/proceso.md)). |
+
 > [!NOTE]
 > Este repositorio es solo de presentación. El código de Adonis es privado; aquí están el video, las capturas, cómo funciona y cómo se hizo.
 
